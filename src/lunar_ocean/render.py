@@ -1,3 +1,4 @@
+# Lunar Ocean by @hunterspires
 """Procedural pixel art. All coordinates are in the final image grid."""
 
 from pathlib import Path
