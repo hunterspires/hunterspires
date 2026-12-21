@@ -1,4 +1,4 @@
-<img src="ocean.gif?phase=18" width="100%" alt="Waxing gibbous over a shimmering digital ocean">
+<img src="ocean.gif?phase=19" width="100%" alt="Waxing gibbous over a shimmering digital ocean">
 
-**Lunar Ocean** · Waxing gibbous · 85% illuminated  
+**Lunar Ocean** · Waxing gibbous · 90% illuminated  
 [Python source](https://github.com/hunterspires/hunterspires/tree/main/src/lunar_ocean) · [How it works](https://github.com/hunterspires/hunterspires/blob/main/DESIGN.md) · [GitHub Actions](https://github.com/hunterspires/hunterspires/actions/workflows/moon.yml)
